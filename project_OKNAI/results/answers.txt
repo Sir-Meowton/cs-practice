@@ -1,0 +1,53 @@
+Формула-1. Результаты Гран-при сезона 2024
+Строк в CSV: 479
+Среднее число очков на запись: 5.10
+Лидер по очкам в Гран-при: McLaren, 609
+
+Очки по командам:
+McLaren: 609
+Ferrari: 595
+Red Bull: 537
+Mercedes: 433
+Aston Martin: 94
+Alpine: 63
+Haas: 51
+RB: 40
+Williams: 17
+Kick Sauber: 4
+
+Очки по этапам (McLaren / Ferrari):
+ 1. Bahrain: 12 / 27
+ 2. Saudi Arabia: 16 / 22
+ 3. Australia: 27 / 44
+ 4. Japan: 14 / 27
+ 5. China: 22 / 22
+ 6. Miami: 25 / 25
+ 7. Emilia Romagna: 30 / 25
+ 8. Monaco: 30 / 40
+ 9. Canada: 28 / 0
+10. Spain: 25 / 18
+11. Austria: 18 / 15
+12. Great Britain: 27 / 11
+13. Hungary: 43 / 20
+14. Belgium: 28 / 23
+15. Netherlands: 38 / 25
+16. Italy: 34 / 37
+17. Azerbaijan: 38 / 18
+18. Singapore: 40 / 16
+19. United States: 22 / 43
+20. Mexico: 22 / 41
+21. Brazil: 12 / 10
+22. Las Vegas: 15 / 27
+23. Qatar: 17 / 26
+24. Abu Dhabi: 26 / 33
+
+Сравнение стартовых групп (DNS исключены):
+Места 1–10: 201 из 238 набрали очки (84.5%).
+Места 11 и дальше: 39 из 238 набрали очки (16.4%).
+Разница: 68.1 процентного пункта.
+
+Записей с числовым местом в итоговом протоколе: 431
+Среднее изменение позиции (старт минус итог): +0.59
+Максимальный выигрыш позиций: +16
+Max Verstappen, Brazil: 17 → 1
+Charles Leclerc, Abu Dhabi: 19 → 3
