@@ -1,0 +1,480 @@
+round,track,driver,team,grid,finish,points,status
+1,Bahrain,Max Verstappen,Red Bull,1,1,26,OK
+1,Bahrain,Sergio Perez,Red Bull,5,2,18,OK
+1,Bahrain,Carlos Sainz,Ferrari,4,3,15,OK
+1,Bahrain,Charles Leclerc,Ferrari,2,4,12,OK
+1,Bahrain,George Russell,Mercedes,3,5,10,OK
+1,Bahrain,Lando Norris,McLaren,7,6,8,OK
+1,Bahrain,Lewis Hamilton,Mercedes,9,7,6,OK
+1,Bahrain,Oscar Piastri,McLaren,8,8,4,OK
+1,Bahrain,Fernando Alonso,Aston Martin,6,9,2,OK
+1,Bahrain,Lance Stroll,Aston Martin,12,10,1,OK
+1,Bahrain,Guanyu Zhou,Kick Sauber,17,11,0,OK
+1,Bahrain,Kevin Magnussen,Haas,15,12,0,OK
+1,Bahrain,Daniel Ricciardo,RB,14,13,0,OK
+1,Bahrain,Yuki Tsunoda,RB,11,14,0,OK
+1,Bahrain,Alexander Albon,Williams,13,15,0,OK
+1,Bahrain,Nico Hulkenberg,Haas,10,16,0,OK
+1,Bahrain,Esteban Ocon,Alpine,19,17,0,OK
+1,Bahrain,Pierre Gasly,Alpine,20,18,0,OK
+1,Bahrain,Valtteri Bottas,Kick Sauber,16,19,0,OK
+1,Bahrain,Logan Sargeant,Williams,18,20,0,OK
+2,Saudi Arabia,Max Verstappen,Red Bull,1,1,25,OK
+2,Saudi Arabia,Sergio Perez,Red Bull,3,2,18,OK
+2,Saudi Arabia,Charles Leclerc,Ferrari,2,3,16,OK
+2,Saudi Arabia,Oscar Piastri,McLaren,5,4,12,OK
+2,Saudi Arabia,Fernando Alonso,Aston Martin,4,5,10,OK
+2,Saudi Arabia,George Russell,Mercedes,7,6,8,OK
+2,Saudi Arabia,Oliver Bearman,Ferrari,11,7,6,OK
+2,Saudi Arabia,Lando Norris,McLaren,6,8,4,OK
+2,Saudi Arabia,Lewis Hamilton,Mercedes,8,9,2,OK
+2,Saudi Arabia,Nico Hulkenberg,Haas,15,10,1,OK
+2,Saudi Arabia,Alexander Albon,Williams,12,11,0,OK
+2,Saudi Arabia,Kevin Magnussen,Haas,13,12,0,OK
+2,Saudi Arabia,Esteban Ocon,Alpine,17,13,0,OK
+2,Saudi Arabia,Logan Sargeant,Williams,19,14,0,OK
+2,Saudi Arabia,Yuki Tsunoda,RB,9,15,0,OK
+2,Saudi Arabia,Daniel Ricciardo,RB,14,16,0,OK
+2,Saudi Arabia,Valtteri Bottas,Kick Sauber,16,17,0,OK
+2,Saudi Arabia,Guanyu Zhou,Kick Sauber,20,18,0,OK
+2,Saudi Arabia,Lance Stroll,Aston Martin,10,,0,DNF
+2,Saudi Arabia,Pierre Gasly,Alpine,18,,0,DNF
+3,Australia,Carlos Sainz,Ferrari,2,1,25,OK
+3,Australia,Charles Leclerc,Ferrari,4,2,19,OK
+3,Australia,Lando Norris,McLaren,3,3,15,OK
+3,Australia,Oscar Piastri,McLaren,5,4,12,OK
+3,Australia,Sergio Perez,Red Bull,6,5,10,OK
+3,Australia,Lance Stroll,Aston Martin,9,6,8,OK
+3,Australia,Yuki Tsunoda,RB,8,7,6,OK
+3,Australia,Fernando Alonso,Aston Martin,10,8,4,OK
+3,Australia,Nico Hulkenberg,Haas,16,9,2,OK
+3,Australia,Kevin Magnussen,Haas,14,10,1,OK
+3,Australia,Alexander Albon,Williams,12,11,0,OK
+3,Australia,Daniel Ricciardo,RB,18,12,0,OK
+3,Australia,Pierre Gasly,Alpine,17,13,0,OK
+3,Australia,Valtteri Bottas,Kick Sauber,13,14,0,OK
+3,Australia,Guanyu Zhou,Kick Sauber,19,15,0,OK
+3,Australia,Esteban Ocon,Alpine,15,16,0,OK
+3,Australia,George Russell,Mercedes,7,17,0,DNF
+3,Australia,Lewis Hamilton,Mercedes,11,,0,DNF
+3,Australia,Max Verstappen,Red Bull,1,,0,DNF
+4,Japan,Max Verstappen,Red Bull,1,1,26,OK
+4,Japan,Sergio Perez,Red Bull,2,2,18,OK
+4,Japan,Carlos Sainz,Ferrari,4,3,15,OK
+4,Japan,Charles Leclerc,Ferrari,8,4,12,OK
+4,Japan,Lando Norris,McLaren,3,5,10,OK
+4,Japan,Fernando Alonso,Aston Martin,5,6,8,OK
+4,Japan,George Russell,Mercedes,9,7,6,OK
+4,Japan,Oscar Piastri,McLaren,6,8,4,OK
+4,Japan,Lewis Hamilton,Mercedes,7,9,2,OK
+4,Japan,Yuki Tsunoda,RB,10,10,1,OK
+4,Japan,Nico Hulkenberg,Haas,12,11,0,OK
+4,Japan,Lance Stroll,Aston Martin,16,12,0,OK
+4,Japan,Kevin Magnussen,Haas,18,13,0,OK
+4,Japan,Valtteri Bottas,Kick Sauber,13,14,0,OK
+4,Japan,Esteban Ocon,Alpine,15,15,0,OK
+4,Japan,Pierre Gasly,Alpine,17,16,0,OK
+4,Japan,Logan Sargeant,Williams,19,17,0,OK
+4,Japan,Guanyu Zhou,Kick Sauber,20,,0,DNF
+4,Japan,Daniel Ricciardo,RB,11,,0,DNF
+4,Japan,Alexander Albon,Williams,14,,0,DNF
+5,China,Max Verstappen,Red Bull,1,1,25,OK
+5,China,Lando Norris,McLaren,4,2,18,OK
+5,China,Sergio Perez,Red Bull,2,3,15,OK
+5,China,Charles Leclerc,Ferrari,6,4,12,OK
+5,China,Carlos Sainz,Ferrari,7,5,10,OK
+5,China,George Russell,Mercedes,8,6,8,OK
+5,China,Fernando Alonso,Aston Martin,3,7,7,OK
+5,China,Oscar Piastri,McLaren,5,8,4,OK
+5,China,Lewis Hamilton,Mercedes,18,9,2,OK
+5,China,Nico Hulkenberg,Haas,9,10,1,OK
+5,China,Esteban Ocon,Alpine,13,11,0,OK
+5,China,Alexander Albon,Williams,14,12,0,OK
+5,China,Pierre Gasly,Alpine,15,13,0,OK
+5,China,Guanyu Zhou,Kick Sauber,16,14,0,OK
+5,China,Lance Stroll,Aston Martin,11,15,0,OK
+5,China,Kevin Magnussen,Haas,17,16,0,OK
+5,China,Logan Sargeant,Williams,20,17,0,OK
+5,China,Daniel Ricciardo,RB,12,,0,DNF
+5,China,Yuki Tsunoda,RB,19,,0,DNF
+5,China,Valtteri Bottas,Kick Sauber,10,,0,DNF
+6,Miami,Lando Norris,McLaren,5,1,25,OK
+6,Miami,Max Verstappen,Red Bull,1,2,18,OK
+6,Miami,Charles Leclerc,Ferrari,2,3,15,OK
+6,Miami,Sergio Perez,Red Bull,4,4,12,OK
+6,Miami,Carlos Sainz,Ferrari,3,5,10,OK
+6,Miami,Lewis Hamilton,Mercedes,8,6,8,OK
+6,Miami,Yuki Tsunoda,RB,10,7,6,OK
+6,Miami,George Russell,Mercedes,7,8,4,OK
+6,Miami,Fernando Alonso,Aston Martin,15,9,2,OK
+6,Miami,Esteban Ocon,Alpine,13,10,1,OK
+6,Miami,Nico Hulkenberg,Haas,9,11,0,OK
+6,Miami,Pierre Gasly,Alpine,12,12,0,OK
+6,Miami,Oscar Piastri,McLaren,6,13,0,OK
+6,Miami,Guanyu Zhou,Kick Sauber,19,14,0,OK
+6,Miami,Daniel Ricciardo,RB,20,15,0,OK
+6,Miami,Valtteri Bottas,Kick Sauber,16,16,0,OK
+6,Miami,Lance Stroll,Aston Martin,11,17,0,OK
+6,Miami,Alexander Albon,Williams,14,18,0,OK
+6,Miami,Kevin Magnussen,Haas,18,19,0,OK
+6,Miami,Logan Sargeant,Williams,17,,0,DNF
+7,Emilia Romagna,Max Verstappen,Red Bull,1,1,25,OK
+7,Emilia Romagna,Lando Norris,McLaren,2,2,18,OK
+7,Emilia Romagna,Charles Leclerc,Ferrari,3,3,15,OK
+7,Emilia Romagna,Oscar Piastri,McLaren,5,4,12,OK
+7,Emilia Romagna,Carlos Sainz,Ferrari,4,5,10,OK
+7,Emilia Romagna,Lewis Hamilton,Mercedes,8,6,8,OK
+7,Emilia Romagna,George Russell,Mercedes,6,7,7,OK
+7,Emilia Romagna,Sergio Perez,Red Bull,11,8,4,OK
+7,Emilia Romagna,Lance Stroll,Aston Martin,13,9,2,OK
+7,Emilia Romagna,Yuki Tsunoda,RB,7,10,1,OK
+7,Emilia Romagna,Nico Hulkenberg,Haas,10,11,0,OK
+7,Emilia Romagna,Kevin Magnussen,Haas,18,12,0,OK
+7,Emilia Romagna,Daniel Ricciardo,RB,9,13,0,OK
+7,Emilia Romagna,Esteban Ocon,Alpine,12,14,0,OK
+7,Emilia Romagna,Guanyu Zhou,Kick Sauber,17,15,0,OK
+7,Emilia Romagna,Pierre Gasly,Alpine,15,16,0,OK
+7,Emilia Romagna,Logan Sargeant,Williams,19,17,0,OK
+7,Emilia Romagna,Valtteri Bottas,Kick Sauber,16,18,0,OK
+7,Emilia Romagna,Fernando Alonso,Aston Martin,20,19,0,OK
+7,Emilia Romagna,Alexander Albon,Williams,14,,0,DNF
+8,Monaco,Charles Leclerc,Ferrari,1,1,25,OK
+8,Monaco,Oscar Piastri,McLaren,2,2,18,OK
+8,Monaco,Carlos Sainz,Ferrari,3,3,15,OK
+8,Monaco,Lando Norris,McLaren,4,4,12,OK
+8,Monaco,George Russell,Mercedes,5,5,10,OK
+8,Monaco,Max Verstappen,Red Bull,6,6,8,OK
+8,Monaco,Lewis Hamilton,Mercedes,7,7,7,OK
+8,Monaco,Yuki Tsunoda,RB,8,8,4,OK
+8,Monaco,Alexander Albon,Williams,9,9,2,OK
+8,Monaco,Pierre Gasly,Alpine,10,10,1,OK
+8,Monaco,Fernando Alonso,Aston Martin,14,11,0,OK
+8,Monaco,Daniel Ricciardo,RB,12,12,0,OK
+8,Monaco,Valtteri Bottas,Kick Sauber,17,13,0,OK
+8,Monaco,Lance Stroll,Aston Martin,13,14,0,OK
+8,Monaco,Logan Sargeant,Williams,15,15,0,OK
+8,Monaco,Guanyu Zhou,Kick Sauber,18,16,0,OK
+8,Monaco,Esteban Ocon,Alpine,11,,0,DNF
+8,Monaco,Sergio Perez,Red Bull,16,,0,DNF
+8,Monaco,Nico Hulkenberg,Haas,19,,0,DNF
+8,Monaco,Kevin Magnussen,Haas,20,,0,DNF
+9,Canada,Max Verstappen,Red Bull,2,1,25,OK
+9,Canada,Lando Norris,McLaren,3,2,18,OK
+9,Canada,George Russell,Mercedes,1,3,15,OK
+9,Canada,Lewis Hamilton,Mercedes,7,4,13,OK
+9,Canada,Oscar Piastri,McLaren,4,5,10,OK
+9,Canada,Fernando Alonso,Aston Martin,6,6,8,OK
+9,Canada,Lance Stroll,Aston Martin,9,7,6,OK
+9,Canada,Daniel Ricciardo,RB,5,8,4,OK
+9,Canada,Pierre Gasly,Alpine,15,9,2,OK
+9,Canada,Esteban Ocon,Alpine,18,10,1,OK
+9,Canada,Nico Hulkenberg,Haas,17,11,0,OK
+9,Canada,Kevin Magnussen,Haas,14,12,0,OK
+9,Canada,Valtteri Bottas,Kick Sauber,19,13,0,OK
+9,Canada,Yuki Tsunoda,RB,8,14,0,OK
+9,Canada,Guanyu Zhou,Kick Sauber,20,15,0,OK
+9,Canada,Carlos Sainz,Ferrari,12,,0,DNF
+9,Canada,Alexander Albon,Williams,10,,0,DNF
+9,Canada,Sergio Perez,Red Bull,16,,0,DNF
+9,Canada,Charles Leclerc,Ferrari,11,,0,DNF
+9,Canada,Logan Sargeant,Williams,13,,0,DNF
+10,Spain,Max Verstappen,Red Bull,2,1,25,OK
+10,Spain,Lando Norris,McLaren,1,2,19,OK
+10,Spain,Lewis Hamilton,Mercedes,3,3,15,OK
+10,Spain,George Russell,Mercedes,4,4,12,OK
+10,Spain,Charles Leclerc,Ferrari,5,5,10,OK
+10,Spain,Carlos Sainz,Ferrari,6,6,8,OK
+10,Spain,Oscar Piastri,McLaren,9,7,6,OK
+10,Spain,Sergio Perez,Red Bull,11,8,4,OK
+10,Spain,Pierre Gasly,Alpine,7,9,2,OK
+10,Spain,Esteban Ocon,Alpine,8,10,1,OK
+10,Spain,Nico Hulkenberg,Haas,13,11,0,OK
+10,Spain,Fernando Alonso,Aston Martin,10,12,0,OK
+10,Spain,Guanyu Zhou,Kick Sauber,15,13,0,OK
+10,Spain,Lance Stroll,Aston Martin,14,14,0,OK
+10,Spain,Daniel Ricciardo,RB,18,15,0,OK
+10,Spain,Valtteri Bottas,Kick Sauber,12,16,0,OK
+10,Spain,Kevin Magnussen,Haas,16,17,0,OK
+10,Spain,Alexander Albon,Williams,20,18,0,OK
+10,Spain,Yuki Tsunoda,RB,17,19,0,OK
+10,Spain,Logan Sargeant,Williams,19,20,0,OK
+11,Austria,George Russell,Mercedes,3,1,25,OK
+11,Austria,Oscar Piastri,McLaren,7,2,18,OK
+11,Austria,Carlos Sainz,Ferrari,4,3,15,OK
+11,Austria,Lewis Hamilton,Mercedes,5,4,12,OK
+11,Austria,Max Verstappen,Red Bull,1,5,10,OK
+11,Austria,Nico Hulkenberg,Haas,9,6,8,OK
+11,Austria,Sergio Perez,Red Bull,8,7,6,OK
+11,Austria,Kevin Magnussen,Haas,12,8,4,OK
+11,Austria,Daniel Ricciardo,RB,11,9,2,OK
+11,Austria,Pierre Gasly,Alpine,13,10,1,OK
+11,Austria,Charles Leclerc,Ferrari,6,11,0,OK
+11,Austria,Esteban Ocon,Alpine,10,12,0,OK
+11,Austria,Lance Stroll,Aston Martin,17,13,0,OK
+11,Austria,Yuki Tsunoda,RB,14,14,0,OK
+11,Austria,Alexander Albon,Williams,16,15,0,OK
+11,Austria,Valtteri Bottas,Kick Sauber,18,16,0,OK
+11,Austria,Guanyu Zhou,Kick Sauber,20,17,0,OK
+11,Austria,Fernando Alonso,Aston Martin,15,18,0,OK
+11,Austria,Logan Sargeant,Williams,19,19,0,OK
+11,Austria,Lando Norris,McLaren,2,20,0,OK
+12,Great Britain,Lewis Hamilton,Mercedes,2,1,25,OK
+12,Great Britain,Max Verstappen,Red Bull,4,2,18,OK
+12,Great Britain,Lando Norris,McLaren,3,3,15,OK
+12,Great Britain,Oscar Piastri,McLaren,5,4,12,OK
+12,Great Britain,Carlos Sainz,Ferrari,7,5,11,OK
+12,Great Britain,Nico Hulkenberg,Haas,6,6,8,OK
+12,Great Britain,Lance Stroll,Aston Martin,8,7,6,OK
+12,Great Britain,Fernando Alonso,Aston Martin,10,8,4,OK
+12,Great Britain,Alexander Albon,Williams,9,9,2,OK
+12,Great Britain,Yuki Tsunoda,RB,13,10,1,OK
+12,Great Britain,Logan Sargeant,Williams,12,11,0,OK
+12,Great Britain,Kevin Magnussen,Haas,17,12,0,OK
+12,Great Britain,Daniel Ricciardo,RB,15,13,0,OK
+12,Great Britain,Charles Leclerc,Ferrari,11,14,0,OK
+12,Great Britain,Valtteri Bottas,Kick Sauber,16,15,0,OK
+12,Great Britain,Esteban Ocon,Alpine,18,16,0,OK
+12,Great Britain,Sergio Perez,Red Bull,20,17,0,OK
+12,Great Britain,Guanyu Zhou,Kick Sauber,14,18,0,OK
+12,Great Britain,George Russell,Mercedes,1,,0,DNF
+12,Great Britain,Pierre Gasly,Alpine,19,,0,DNS
+13,Hungary,Oscar Piastri,McLaren,2,1,25,OK
+13,Hungary,Lando Norris,McLaren,1,2,18,OK
+13,Hungary,Lewis Hamilton,Mercedes,5,3,15,OK
+13,Hungary,Charles Leclerc,Ferrari,6,4,12,OK
+13,Hungary,Max Verstappen,Red Bull,3,5,10,OK
+13,Hungary,Carlos Sainz,Ferrari,4,6,8,OK
+13,Hungary,Sergio Perez,Red Bull,16,7,6,OK
+13,Hungary,George Russell,Mercedes,17,8,5,OK
+13,Hungary,Yuki Tsunoda,RB,10,9,2,OK
+13,Hungary,Lance Stroll,Aston Martin,8,10,1,OK
+13,Hungary,Fernando Alonso,Aston Martin,7,11,0,OK
+13,Hungary,Daniel Ricciardo,RB,9,12,0,OK
+13,Hungary,Nico Hulkenberg,Haas,11,13,0,OK
+13,Hungary,Alexander Albon,Williams,13,14,0,OK
+13,Hungary,Kevin Magnussen,Haas,15,15,0,OK
+13,Hungary,Valtteri Bottas,Kick Sauber,12,16,0,OK
+13,Hungary,Logan Sargeant,Williams,14,17,0,OK
+13,Hungary,Esteban Ocon,Alpine,19,18,0,OK
+13,Hungary,Guanyu Zhou,Kick Sauber,18,19,0,OK
+13,Hungary,Pierre Gasly,Alpine,20,,0,DNF
+14,Belgium,George Russell,Mercedes,6,,0,OK
+14,Belgium,Lewis Hamilton,Mercedes,3,1,25,OK
+14,Belgium,Oscar Piastri,McLaren,5,2,18,OK
+14,Belgium,Charles Leclerc,Ferrari,1,3,15,OK
+14,Belgium,Max Verstappen,Red Bull,11,4,12,OK
+14,Belgium,Lando Norris,McLaren,4,5,10,OK
+14,Belgium,Carlos Sainz,Ferrari,7,6,8,OK
+14,Belgium,Sergio Perez,Red Bull,2,7,7,OK
+14,Belgium,Fernando Alonso,Aston Martin,8,8,4,OK
+14,Belgium,Esteban Ocon,Alpine,9,9,2,OK
+14,Belgium,Daniel Ricciardo,RB,13,10,1,OK
+14,Belgium,Lance Stroll,Aston Martin,15,11,0,OK
+14,Belgium,Alexander Albon,Williams,10,12,0,OK
+14,Belgium,Pierre Gasly,Alpine,12,13,0,OK
+14,Belgium,Kevin Magnussen,Haas,17,14,0,OK
+14,Belgium,Valtteri Bottas,Kick Sauber,14,15,0,OK
+14,Belgium,Yuki Tsunoda,RB,20,16,0,OK
+14,Belgium,Logan Sargeant,Williams,18,17,0,OK
+14,Belgium,Nico Hulkenberg,Haas,16,18,0,OK
+14,Belgium,Guanyu Zhou,Kick Sauber,19,,0,DNF
+15,Netherlands,Lando Norris,McLaren,1,1,26,OK
+15,Netherlands,Max Verstappen,Red Bull,2,2,18,OK
+15,Netherlands,Charles Leclerc,Ferrari,6,3,15,OK
+15,Netherlands,Oscar Piastri,McLaren,3,4,12,OK
+15,Netherlands,Carlos Sainz,Ferrari,10,5,10,OK
+15,Netherlands,Sergio Perez,Red Bull,5,6,8,OK
+15,Netherlands,George Russell,Mercedes,4,7,6,OK
+15,Netherlands,Lewis Hamilton,Mercedes,14,8,4,OK
+15,Netherlands,Pierre Gasly,Alpine,9,9,2,OK
+15,Netherlands,Fernando Alonso,Aston Martin,7,10,1,OK
+15,Netherlands,Nico Hulkenberg,Haas,12,11,0,OK
+15,Netherlands,Daniel Ricciardo,RB,13,12,0,OK
+15,Netherlands,Lance Stroll,Aston Martin,8,13,0,OK
+15,Netherlands,Alexander Albon,Williams,19,14,0,OK
+15,Netherlands,Esteban Ocon,Alpine,15,15,0,OK
+15,Netherlands,Logan Sargeant,Williams,18,16,0,OK
+15,Netherlands,Yuki Tsunoda,RB,11,17,0,OK
+15,Netherlands,Kevin Magnussen,Haas,20,18,0,OK
+15,Netherlands,Valtteri Bottas,Kick Sauber,16,19,0,OK
+15,Netherlands,Guanyu Zhou,Kick Sauber,17,20,0,OK
+16,Italy,Charles Leclerc,Ferrari,4,1,25,OK
+16,Italy,Oscar Piastri,McLaren,2,2,18,OK
+16,Italy,Lando Norris,McLaren,1,3,16,OK
+16,Italy,Carlos Sainz,Ferrari,5,4,12,OK
+16,Italy,Lewis Hamilton,Mercedes,6,5,10,OK
+16,Italy,Max Verstappen,Red Bull,7,6,8,OK
+16,Italy,George Russell,Mercedes,3,7,6,OK
+16,Italy,Sergio Perez,Red Bull,8,8,4,OK
+16,Italy,Alexander Albon,Williams,9,9,2,OK
+16,Italy,Kevin Magnussen,Haas,13,10,1,OK
+16,Italy,Fernando Alonso,Aston Martin,11,11,0,OK
+16,Italy,Franco Colapinto,Williams,18,12,0,OK
+16,Italy,Daniel Ricciardo,RB,12,13,0,OK
+16,Italy,Esteban Ocon,Alpine,15,14,0,OK
+16,Italy,Pierre Gasly,Alpine,14,15,0,OK
+16,Italy,Valtteri Bottas,Kick Sauber,19,16,0,OK
+16,Italy,Nico Hulkenberg,Haas,10,17,0,OK
+16,Italy,Guanyu Zhou,Kick Sauber,20,18,0,OK
+16,Italy,Lance Stroll,Aston Martin,17,19,0,OK
+16,Italy,Yuki Tsunoda,RB,16,,0,DNF
+17,Azerbaijan,Oscar Piastri,McLaren,2,1,25,OK
+17,Azerbaijan,Charles Leclerc,Ferrari,1,2,18,OK
+17,Azerbaijan,George Russell,Mercedes,5,3,15,OK
+17,Azerbaijan,Lando Norris,McLaren,15,4,13,OK
+17,Azerbaijan,Max Verstappen,Red Bull,6,5,10,OK
+17,Azerbaijan,Fernando Alonso,Aston Martin,7,6,8,OK
+17,Azerbaijan,Alexander Albon,Williams,9,7,6,OK
+17,Azerbaijan,Franco Colapinto,Williams,8,8,4,OK
+17,Azerbaijan,Lewis Hamilton,Mercedes,19,9,2,OK
+17,Azerbaijan,Oliver Bearman,Haas,10,10,1,OK
+17,Azerbaijan,Nico Hulkenberg,Haas,12,11,0,OK
+17,Azerbaijan,Pierre Gasly,Alpine,18,12,0,OK
+17,Azerbaijan,Daniel Ricciardo,RB,14,13,0,OK
+17,Azerbaijan,Guanyu Zhou,Kick Sauber,17,14,0,OK
+17,Azerbaijan,Esteban Ocon,Alpine,20,15,0,OK
+17,Azerbaijan,Valtteri Bottas,Kick Sauber,16,16,0,OK
+17,Azerbaijan,Sergio Perez,Red Bull,4,17,0,DNF
+17,Azerbaijan,Carlos Sainz,Ferrari,3,18,0,DNF
+17,Azerbaijan,Lance Stroll,Aston Martin,13,19,0,DNF
+17,Azerbaijan,Yuki Tsunoda,RB,11,,0,DNF
+18,Singapore,Lando Norris,McLaren,1,1,25,OK
+18,Singapore,Max Verstappen,Red Bull,2,2,18,OK
+18,Singapore,Oscar Piastri,McLaren,5,3,15,OK
+18,Singapore,George Russell,Mercedes,4,4,12,OK
+18,Singapore,Charles Leclerc,Ferrari,9,5,10,OK
+18,Singapore,Lewis Hamilton,Mercedes,3,6,8,OK
+18,Singapore,Carlos Sainz,Ferrari,10,7,6,OK
+18,Singapore,Fernando Alonso,Aston Martin,7,8,4,OK
+18,Singapore,Nico Hulkenberg,Haas,6,9,2,OK
+18,Singapore,Sergio Perez,Red Bull,13,10,1,OK
+18,Singapore,Franco Colapinto,Williams,12,11,0,OK
+18,Singapore,Yuki Tsunoda,RB,8,12,0,OK
+18,Singapore,Esteban Ocon,Alpine,15,13,0,OK
+18,Singapore,Lance Stroll,Aston Martin,17,14,0,OK
+18,Singapore,Guanyu Zhou,Kick Sauber,20,15,0,OK
+18,Singapore,Valtteri Bottas,Kick Sauber,19,16,0,OK
+18,Singapore,Pierre Gasly,Alpine,18,17,0,OK
+18,Singapore,Daniel Ricciardo,RB,16,18,0,OK
+18,Singapore,Kevin Magnussen,Haas,14,19,0,DNF
+18,Singapore,Alexander Albon,Williams,11,,0,DNF
+19,United States,Charles Leclerc,Ferrari,4,1,25,OK
+19,United States,Carlos Sainz,Ferrari,3,2,18,OK
+19,United States,Max Verstappen,Red Bull,2,3,15,OK
+19,United States,Lando Norris,McLaren,1,4,12,OK
+19,United States,Oscar Piastri,McLaren,5,5,10,OK
+19,United States,George Russell,Mercedes,20,6,8,OK
+19,United States,Sergio Perez,Red Bull,9,7,6,OK
+19,United States,Nico Hulkenberg,Haas,11,8,4,OK
+19,United States,Liam Lawson,RB,19,9,2,OK
+19,United States,Franco Colapinto,Williams,15,10,1,OK
+19,United States,Kevin Magnussen,Haas,8,11,0,OK
+19,United States,Pierre Gasly,Alpine,6,12,0,OK
+19,United States,Fernando Alonso,Aston Martin,7,13,0,OK
+19,United States,Yuki Tsunoda,RB,10,14,0,OK
+19,United States,Lance Stroll,Aston Martin,13,15,0,OK
+19,United States,Alexander Albon,Williams,14,16,0,OK
+19,United States,Valtteri Bottas,Kick Sauber,16,17,0,OK
+19,United States,Esteban Ocon,Alpine,12,18,0,OK
+19,United States,Guanyu Zhou,Kick Sauber,18,19,0,OK
+19,United States,Lewis Hamilton,Mercedes,17,,0,DNF
+20,Mexico,Carlos Sainz,Ferrari,1,1,25,OK
+20,Mexico,Lando Norris,McLaren,3,2,18,OK
+20,Mexico,Charles Leclerc,Ferrari,4,3,16,OK
+20,Mexico,Lewis Hamilton,Mercedes,6,4,12,OK
+20,Mexico,George Russell,Mercedes,5,5,10,OK
+20,Mexico,Max Verstappen,Red Bull,2,6,8,OK
+20,Mexico,Kevin Magnussen,Haas,7,7,6,OK
+20,Mexico,Oscar Piastri,McLaren,17,8,4,OK
+20,Mexico,Nico Hulkenberg,Haas,10,9,2,OK
+20,Mexico,Pierre Gasly,Alpine,8,10,1,OK
+20,Mexico,Lance Stroll,Aston Martin,14,11,0,OK
+20,Mexico,Franco Colapinto,Williams,16,12,0,OK
+20,Mexico,Esteban Ocon,Alpine,20,13,0,OK
+20,Mexico,Valtteri Bottas,Kick Sauber,15,14,0,OK
+20,Mexico,Guanyu Zhou,Kick Sauber,19,15,0,OK
+20,Mexico,Liam Lawson,RB,12,16,0,OK
+20,Mexico,Sergio Perez,Red Bull,18,17,0,OK
+20,Mexico,Fernando Alonso,Aston Martin,13,,0,DNF
+20,Mexico,Alexander Albon,Williams,9,,0,DNF
+20,Mexico,Yuki Tsunoda,RB,11,,0,DNF
+21,Brazil,Max Verstappen,Red Bull,17,1,26,OK
+21,Brazil,Esteban Ocon,Alpine,4,2,18,OK
+21,Brazil,Pierre Gasly,Alpine,13,3,15,OK
+21,Brazil,George Russell,Mercedes,2,4,12,OK
+21,Brazil,Charles Leclerc,Ferrari,6,5,10,OK
+21,Brazil,Lando Norris,McLaren,1,6,8,OK
+21,Brazil,Yuki Tsunoda,RB,3,7,6,OK
+21,Brazil,Oscar Piastri,McLaren,8,8,4,OK
+21,Brazil,Liam Lawson,RB,5,9,2,OK
+21,Brazil,Lewis Hamilton,Mercedes,14,10,1,OK
+21,Brazil,Sergio Perez,Red Bull,12,11,0,OK
+21,Brazil,Oliver Bearman,Haas,15,12,0,OK
+21,Brazil,Valtteri Bottas,Kick Sauber,11,13,0,OK
+21,Brazil,Fernando Alonso,Aston Martin,9,14,0,OK
+21,Brazil,Guanyu Zhou,Kick Sauber,19,15,0,OK
+21,Brazil,Carlos Sainz,Ferrari,20,,0,DNF
+21,Brazil,Franco Colapinto,Williams,16,,0,DNF
+21,Brazil,Alexander Albon,Williams,7,,0,DNS
+21,Brazil,Lance Stroll,Aston Martin,10,,0,DNS
+21,Brazil,Nico Hulkenberg,Haas,18,,0,DSQ
+22,Las Vegas,George Russell,Mercedes,1,1,25,OK
+22,Las Vegas,Lewis Hamilton,Mercedes,10,2,18,OK
+22,Las Vegas,Carlos Sainz,Ferrari,2,3,15,OK
+22,Las Vegas,Charles Leclerc,Ferrari,4,4,12,OK
+22,Las Vegas,Max Verstappen,Red Bull,5,5,10,OK
+22,Las Vegas,Lando Norris,McLaren,6,6,9,OK
+22,Las Vegas,Oscar Piastri,McLaren,8,7,6,OK
+22,Las Vegas,Nico Hulkenberg,Haas,9,8,4,OK
+22,Las Vegas,Yuki Tsunoda,RB,7,9,2,OK
+22,Las Vegas,Sergio Perez,Red Bull,15,10,1,OK
+22,Las Vegas,Fernando Alonso,Aston Martin,16,11,0,OK
+22,Las Vegas,Kevin Magnussen,Haas,12,12,0,OK
+22,Las Vegas,Guanyu Zhou,Kick Sauber,13,13,0,OK
+22,Las Vegas,Franco Colapinto,Williams,20,14,0,OK
+22,Las Vegas,Lance Stroll,Aston Martin,18,15,0,OK
+22,Las Vegas,Liam Lawson,RB,14,16,0,OK
+22,Las Vegas,Esteban Ocon,Alpine,11,17,0,OK
+22,Las Vegas,Valtteri Bottas,Kick Sauber,19,18,0,OK
+22,Las Vegas,Alexander Albon,Williams,17,,0,DNF
+22,Las Vegas,Pierre Gasly,Alpine,3,,0,DNF
+23,Qatar,Max Verstappen,Red Bull,2,1,25,OK
+23,Qatar,Charles Leclerc,Ferrari,5,2,18,OK
+23,Qatar,Oscar Piastri,McLaren,4,3,15,OK
+23,Qatar,George Russell,Mercedes,1,4,12,OK
+23,Qatar,Pierre Gasly,Alpine,11,5,10,OK
+23,Qatar,Carlos Sainz,Ferrari,7,6,8,OK
+23,Qatar,Fernando Alonso,Aston Martin,8,7,6,OK
+23,Qatar,Guanyu Zhou,Kick Sauber,12,8,4,OK
+23,Qatar,Kevin Magnussen,Haas,10,9,2,OK
+23,Qatar,Lando Norris,McLaren,3,10,2,OK
+23,Qatar,Valtteri Bottas,Kick Sauber,13,11,0,OK
+23,Qatar,Lewis Hamilton,Mercedes,6,12,0,OK
+23,Qatar,Yuki Tsunoda,RB,14,13,0,OK
+23,Qatar,Liam Lawson,RB,17,14,0,OK
+23,Qatar,Alexander Albon,Williams,16,15,0,OK
+23,Qatar,Nico Hulkenberg,Haas,18,,0,DNF
+23,Qatar,Sergio Perez,Red Bull,9,,0,DNF
+23,Qatar,Lance Stroll,Aston Martin,15,,0,DNF
+23,Qatar,Franco Colapinto,Williams,19,,0,DNF
+23,Qatar,Esteban Ocon,Alpine,20,,0,DNF
+24,Abu Dhabi,Lando Norris,McLaren,1,1,25,OK
+24,Abu Dhabi,Carlos Sainz,Ferrari,3,2,18,OK
+24,Abu Dhabi,Charles Leclerc,Ferrari,19,3,15,OK
+24,Abu Dhabi,Lewis Hamilton,Mercedes,16,4,12,OK
+24,Abu Dhabi,George Russell,Mercedes,6,5,10,OK
+24,Abu Dhabi,Max Verstappen,Red Bull,4,6,8,OK
+24,Abu Dhabi,Pierre Gasly,Alpine,5,7,6,OK
+24,Abu Dhabi,Nico Hulkenberg,Haas,7,8,4,OK
+24,Abu Dhabi,Fernando Alonso,Aston Martin,8,9,2,OK
+24,Abu Dhabi,Oscar Piastri,McLaren,2,10,1,OK
+24,Abu Dhabi,Alexander Albon,Williams,18,11,0,OK
+24,Abu Dhabi,Yuki Tsunoda,RB,11,12,0,OK
+24,Abu Dhabi,Guanyu Zhou,Kick Sauber,15,13,0,OK
+24,Abu Dhabi,Lance Stroll,Aston Martin,13,14,0,OK
+24,Abu Dhabi,Jack Doohan,Alpine,17,15,0,OK
+24,Abu Dhabi,Kevin Magnussen,Haas,14,16,0,OK
+24,Abu Dhabi,Liam Lawson,RB,12,17,0,DNF
+24,Abu Dhabi,Valtteri Bottas,Kick Sauber,9,,0,DNF
+24,Abu Dhabi,Franco Colapinto,Williams,20,,0,DNF
+24,Abu Dhabi,Sergio Perez,Red Bull,10,,0,DNF
