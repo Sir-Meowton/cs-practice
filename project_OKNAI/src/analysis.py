@@ -1,4 +1,5 @@
 from load_data import PROJECT_DIR, load_results
+from numpy_part import show_numpy
 
 
 def points_by_team(results):
@@ -83,6 +84,8 @@ def main():
     results_dir.mkdir(exist_ok=True)
     (results_dir / "answers.txt").write_text(report, encoding="utf-8")
     print(report, end="")
+
+    show_numpy(results, with_finish)
 
 
 if __name__ == "__main__":
