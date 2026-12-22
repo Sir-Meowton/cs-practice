@@ -1,5 +1,6 @@
 from load_data import PROJECT_DIR, load_results
 from numpy_part import show_numpy
+from charts import save_charts
 
 
 def points_by_team(results):
@@ -86,6 +87,8 @@ def main():
     print(report, end="")
 
     show_numpy(results, with_finish)
+    gains = [places_gained(row) for row in with_finish]
+    save_charts(PROJECT_DIR / "charts", team_points, by_round, gains, with_finish)
 
 
 if __name__ == "__main__":
